@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="RyM.css">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="buscador" placeholder="Buscar personaje...">
+    <label for="status">Estatus:</label>
+    <select id="status">
+        <option value="">Todos</option>
+        <option value="alive">Vivo</option>
+        <option value="dead">Muerto</option>
+        <option value="unknown">Desconocido</option>
+    </select>
+
+    <label for="gender">Género:</label>
+    <select id="gender">
+        <option value="">Todos</option>
+        <option value="male">Masculino</option>
+        <option value="female">Femenino</option>
+        <option value="genderless">Sin género</option>
+        <option value="unknown">Desconocido</option>
+    </select>
+
+    <label for="species">Especie:</label>
+    <select id="species">
+        <option value="">Todas</option>
+        <option value="Human">Humano</option>
+        <option value="Alien">Alien</option>
+        <option value="Robot">Robot</option>
+        <option value="unknown">Desconocida</option>
+    </select>
+
+
+    <div id="contenedor"></div>
+
+    <template id="plantilla">
+        <div class="personaje">
+            <img alt="foto" class="image">
+            <p class="id"></p>
+            <h3 class="nombre"></h3>
+            <p class="status"></p>
+            <p class="species"></p>
+            <p class="gender"></p>
+        </div>
+    </template>
+
+    <script src="RyM.js"></script>
+</body>
+</html>
